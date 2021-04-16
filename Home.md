@@ -1,4 +1,4 @@
-Welcome to the LeetCode wiki!<br/>
+Welcome to the my LeetCode memo!<br/>
 
 [32. Longest Valid Parentheses](https://github.com/kumaeki/LeetCode/wiki/32.-Longest-Valid-Parentheses)
 
