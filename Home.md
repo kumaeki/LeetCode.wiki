@@ -2,6 +2,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0032. Longest Valid Parentheses](https://github.com/kumaeki/LeetCode/wiki/0032.-Longest-Valid-Parentheses)
 
+[0048. Rotate Image](https://github.com/kumaeki/LeetCode/wiki/0048.-Rotate-Image)
+
 [0120. Triangle](https://github.com/kumaeki/LeetCode/wiki/0120.-Triangle)
 
 [0554. Brick Wall](https://github.com/kumaeki/LeetCode/wiki/0554.-Brick-Wall)
