@@ -6,6 +6,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0120. Triangle](https://github.com/kumaeki/LeetCode/wiki/0120.-Triangle)
 
+[0326. Power of Three]{https://github.com/kumaeki/LeetCode/wiki/0326.-Power-of-Three}
+
 [0554. Brick Wall](https://github.com/kumaeki/LeetCode/wiki/0554.-Brick-Wall)
 
 [0589. N-ary Tree Preorder Traversal](https://github.com/kumaeki/LeetCode/wiki/0589.-N-ary-Tree-Preorder-Traversal)
