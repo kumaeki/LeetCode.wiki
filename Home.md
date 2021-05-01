@@ -16,6 +16,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0589. N-ary Tree Preorder Traversal](https://github.com/kumaeki/LeetCode/wiki/0589.-N-ary-Tree-Preorder-Traversal)
 
+[0745. Prefix and Suffix Search](https://github.com/kumaeki/LeetCode/wiki/0745.-Prefix-and-Suffix-Search)
+
 [0970. Powerful Integers](https://github.com/kumaeki/LeetCode/wiki/0970.-Powerful-Integers)
 
 [1192. Critical Connections in a Network](https://github.com/kumaeki/LeetCode/wiki/1192.-Critical-Connections-in-a-Network)
