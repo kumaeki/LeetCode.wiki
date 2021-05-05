@@ -26,4 +26,6 @@ Welcome to the my LeetCode memo!<br/>
 
 [1209. Remove All Adjacent Duplicates in String II](https://github.com/kumaeki/LeetCode/wiki/1209.-Remove-All-Adjacent-Duplicates-in-String-II)
 
+[1480. Running Sum of 1d Array](https://github.com/kumaeki/LeetCode/wiki/1480.-Running-Sum-of-1d-Array)
+
 [1642. Furthest Building You Can Reach](https://github.com/kumaeki/LeetCode/wiki/1642.-Furthest-Building-You-Can-Reach)
