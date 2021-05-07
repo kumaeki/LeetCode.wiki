@@ -18,6 +18,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0554. Brick Wall](https://github.com/kumaeki/LeetCode/wiki/0554.-Brick-Wall)
 
+[0583. Delete Operation for Two Strings](https://github.com/kumaeki/LeetCode/wiki/0583.-Delete-Operation-for-Two-Strings)
+
 [0589. N-ary Tree Preorder Traversal](https://github.com/kumaeki/LeetCode/wiki/0589.-N-ary-Tree-Preorder-Traversal)
 
 [0665. Non decreasing Array](https://github.com/kumaeki/LeetCode/wiki/0665.-Non-decreasing-Array)
