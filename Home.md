@@ -14,6 +14,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0120. Triangle](https://github.com/kumaeki/LeetCode/wiki/0120.-Triangle)
 
+[0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
+
 [0326. Power of Three](https://github.com/kumaeki/LeetCode/wiki/0326.-Power-of-Three)
 
 [0554. Brick Wall](https://github.com/kumaeki/LeetCode/wiki/0554.-Brick-Wall)
