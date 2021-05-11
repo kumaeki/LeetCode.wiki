@@ -1,4 +1,6 @@
 Welcome to the my LeetCode memo!<br/>
+<details>
+<summary>0001 ~ 0099</summary>
 
 [0032. Longest Valid Parentheses](https://github.com/kumaeki/LeetCode/wiki/0032.-Longest-Valid-Parentheses)
 
@@ -10,9 +12,16 @@ Welcome to the my LeetCode memo!<br/>
 
 [0063. Unique Paths II](https://github.com/kumaeki/LeetCode/wiki/0063.-Unique-Paths-II)
 
+</details>
+
+<details>
+<summary>0100 ~ 0199</summary>
+
 [0109. Convert Sorted List to Binary Search Tree](https://github.com/kumaeki/LeetCode/wiki/0109.-Convert-Sorted-List-to-Binary-Search-Tree)
 
 [0120. Triangle](https://github.com/kumaeki/LeetCode/wiki/0120.-Triangle)
+
+</details>
 
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
 
