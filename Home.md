@@ -38,6 +38,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [1354. Construct Target Array With Multiple Sums](https://github.com/kumaeki/LeetCode/wiki/1354.-Construct-Target-Array-With-Multiple-Sums)
 
+[1423. Maximum Points You Can Obtain from Cards](https://github.com/kumaeki/LeetCode/wiki/1423.-Maximum-Points-You-Can-Obtain-from-Cards)
+
 [1480. Running Sum of 1d Array](https://github.com/kumaeki/LeetCode/wiki/1480.-Running-Sum-of-1d-Array)
 
 [1642. Furthest Building You Can Reach](https://github.com/kumaeki/LeetCode/wiki/1642.-Furthest-Building-You-Can-Reach)
