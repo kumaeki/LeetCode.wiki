@@ -25,6 +25,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
 
+[0304. Range Sum Query 2D Immutable](https://github.com/kumaeki/LeetCode/wiki/0304.-Range-Sum-Query-2D---Immutable)
+
 [0326. Power of Three](https://github.com/kumaeki/LeetCode/wiki/0326.-Power-of-Three)
 
 [0554. Brick Wall](https://github.com/kumaeki/LeetCode/wiki/0554.-Brick-Wall)
