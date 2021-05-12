@@ -24,6 +24,8 @@ Welcome to the my LeetCode memo!<br/>
 
 </details>
 
+***
+
 <details>
 <summary>0501 ~ 0999</summary>
 
@@ -43,6 +45,8 @@ Welcome to the my LeetCode memo!<br/>
 
 </details>
 
+***
+
 <details>
 <summary>1001 ~ 1499</summary>
 
@@ -57,6 +61,8 @@ Welcome to the my LeetCode memo!<br/>
 [1480. Running Sum of 1d Array](https://github.com/kumaeki/LeetCode/wiki/1480.-Running-Sum-of-1d-Array)
 
 </details>
+
+***
 
 <details>
 <summary>1501 ~ 1999</summary>
