@@ -1,6 +1,6 @@
 Welcome to the my LeetCode memo!<br/>
 <details>
-<summary>0001 ~ 0099</summary>
+<summary>0001 ~ 0499</summary>
 
 [0032. Longest Valid Parentheses](https://github.com/kumaeki/LeetCode/wiki/0032.-Longest-Valid-Parentheses)
 
@@ -12,22 +12,20 @@ Welcome to the my LeetCode memo!<br/>
 
 [0063. Unique Paths II](https://github.com/kumaeki/LeetCode/wiki/0063.-Unique-Paths-II)
 
-</details>
-
-<details>
-<summary>0100 ~ 0199</summary>
-
 [0109. Convert Sorted List to Binary Search Tree](https://github.com/kumaeki/LeetCode/wiki/0109.-Convert-Sorted-List-to-Binary-Search-Tree)
 
 [0120. Triangle](https://github.com/kumaeki/LeetCode/wiki/0120.-Triangle)
-
-</details>
 
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
 
 [0304. Range Sum Query 2D Immutable](https://github.com/kumaeki/LeetCode/wiki/0304.-Range-Sum-Query-2D---Immutable)
 
 [0326. Power of Three](https://github.com/kumaeki/LeetCode/wiki/0326.-Power-of-Three)
+
+</details>
+
+<details>
+<summary>0501 ~ 0999</summary>
 
 [0554. Brick Wall](https://github.com/kumaeki/LeetCode/wiki/0554.-Brick-Wall)
 
@@ -43,6 +41,11 @@ Welcome to the my LeetCode memo!<br/>
 
 [0970. Powerful Integers](https://github.com/kumaeki/LeetCode/wiki/0970.-Powerful-Integers)
 
+</details>
+
+<details>
+<summary>1001 ~ 1499</summary>
+
 [1192. Critical Connections in a Network](https://github.com/kumaeki/LeetCode/wiki/1192.-Critical-Connections-in-a-Network)
 
 [1209. Remove All Adjacent Duplicates in String II](https://github.com/kumaeki/LeetCode/wiki/1209.-Remove-All-Adjacent-Duplicates-in-String-II)
@@ -53,4 +56,11 @@ Welcome to the my LeetCode memo!<br/>
 
 [1480. Running Sum of 1d Array](https://github.com/kumaeki/LeetCode/wiki/1480.-Running-Sum-of-1d-Array)
 
+</details>
+
+<details>
+<summary>1501 ~ 1999</summary>
+
 [1642. Furthest Building You Can Reach](https://github.com/kumaeki/LeetCode/wiki/1642.-Furthest-Building-You-Can-Reach)
+
+</details>
