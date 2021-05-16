@@ -45,6 +45,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0906. Super Palindromes](https://github.com/kumaeki/LeetCode/wiki/0906.-Super-Palindromes)
 
+[0968. Binary Tree Cameras](https://github.com/kumaeki/LeetCode/wiki/0968.-Binary-Tree-Cameras)
+
 [0970. Powerful Integers](https://github.com/kumaeki/LeetCode/wiki/0970.-Powerful-Integers)
 
 </details>
