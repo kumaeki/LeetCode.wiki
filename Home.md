@@ -1,8 +1,7 @@
 Welcome to the my LeetCode memo!<br/>
 <details>
-
 <summary>0001 ~ 0499</summary>
-
+<br/>
 [0032. Longest Valid Parentheses](https://github.com/kumaeki/LeetCode/wiki/0032.-Longest-Valid-Parentheses)
 
 [0034. Find First and Last Position of Element in Sorted Array](https://github.com/kumaeki/LeetCode/wiki/0034.-Find-First-and-Last-Position-of-Element-in-Sorted-Array)
