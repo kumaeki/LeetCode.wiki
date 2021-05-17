@@ -33,6 +33,8 @@ Welcome to the my LeetCode memo!<br/>
 <details>
 <summary>0501 ~ 0999</summary>
 
+<br>
+
 [0554. Brick Wall](https://github.com/kumaeki/LeetCode/wiki/0554.-Brick-Wall)
 
 [0583. Delete Operation for Two Strings](https://github.com/kumaeki/LeetCode/wiki/0583.-Delete-Operation-for-Two-Strings)
@@ -58,6 +60,8 @@ Welcome to the my LeetCode memo!<br/>
 <details>
 <summary>1001 ~ 1499</summary>
 
+<br>
+
 [1048. Longest String Chain](https://github.com/kumaeki/LeetCode/wiki/1048.-Longest-String-Chain)
 
 [1192. Critical Connections in a Network](https://github.com/kumaeki/LeetCode/wiki/1192.-Critical-Connections-in-a-Network)
@@ -76,6 +80,8 @@ Welcome to the my LeetCode memo!<br/>
 
 <details>
 <summary>1501 ~ 1999</summary>
+
+<br>
 
 [1642. Furthest Building You Can Reach](https://github.com/kumaeki/LeetCode/wiki/1642.-Furthest-Building-You-Can-Reach)
 
