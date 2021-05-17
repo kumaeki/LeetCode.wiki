@@ -1,5 +1,6 @@
 Welcome to the my LeetCode memo!<br/>
 <details>
+
 <summary>0001 ~ 0499</summary>
 
 [0032. Longest Valid Parentheses](https://github.com/kumaeki/LeetCode/wiki/0032.-Longest-Valid-Parentheses)
