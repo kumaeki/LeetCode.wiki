@@ -59,7 +59,7 @@ Welcome to the my LeetCode memo!<br/>
 
 </details>
 
-***
+
 
 <details>
 <summary>1001 ~ 1499</summary>
@@ -80,7 +80,7 @@ Welcome to the my LeetCode memo!<br/>
 
 </details>
 
-***
+
 
 <details>
 <summary>1501 ~ 1999</summary>
