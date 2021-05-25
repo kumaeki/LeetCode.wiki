@@ -22,6 +22,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0120. Triangle](https://github.com/kumaeki/LeetCode/wiki/0120.-Triangle)
 
+[0150. Evaluate Reverse Polish Notation](https://github.com/kumaeki/LeetCode/wiki/0150.-Evaluate-Reverse-Polish-Notation)
+
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
 
 [0304. Range Sum Query 2D Immutable](https://github.com/kumaeki/LeetCode/wiki/0304.-Range-Sum-Query-2D---Immutable)
