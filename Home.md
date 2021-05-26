@@ -99,4 +99,6 @@ Welcome to the my LeetCode memo!<br/>
 
 [1642. Furthest Building You Can Reach](https://github.com/kumaeki/LeetCode/wiki/1642.-Furthest-Building-You-Can-Reach)
 
+[1689. Partitioning Into Minimum Number Of Deci Binary Numbers](https://github.com/kumaeki/LeetCode/wiki/1689.-Partitioning-Into-Minimum-Number-Of-Deci-Binary-Numbers)
+
 </details>
