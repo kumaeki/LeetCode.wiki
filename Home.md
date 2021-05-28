@@ -103,4 +103,6 @@ Welcome to the my LeetCode memo!<br/>
 
 [1689. Partitioning Into Minimum Number Of Deci Binary Numbers](https://github.com/kumaeki/LeetCode/wiki/1689.-Partitioning-Into-Minimum-Number-Of-Deci-Binary-Numbers)
 
+[1695. Maximum Erasure Value](https://github.com/kumaeki/LeetCode/wiki/1695.-Maximum-Erasure-Value)
+
 </details>
