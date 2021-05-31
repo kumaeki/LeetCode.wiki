@@ -84,7 +84,7 @@ Welcome to the my LeetCode memo!<br/>
 
 [1209. Remove All Adjacent Duplicates in String II](https://github.com/kumaeki/LeetCode/wiki/1209.-Remove-All-Adjacent-Duplicates-in-String-II)
 
-[1268. Search Suggestions System](https://github.com/kumaeki/LeetCode/wiki/1268.-Search-Suggestions-System)
+[1268. Search Suggestions System](https://github.com/kumaeki/LeetCode/wiki/1268.-Search-Suggestions-System) ...to be continued
 
 [1354. Construct Target Array With Multiple Sums](https://github.com/kumaeki/LeetCode/wiki/1354.-Construct-Target-Array-With-Multiple-Sums)
 
