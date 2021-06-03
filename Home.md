@@ -94,6 +94,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [1423. Maximum Points You Can Obtain from Cards](https://github.com/kumaeki/LeetCode/wiki/1423.-Maximum-Points-You-Can-Obtain-from-Cards)
 
+[1465. Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts](https://github.com/kumaeki/LeetCode/wiki/1465.-Maximum-Area-of-a-Piece-of-Cake-After-Horizontal-and-Vertical-Cuts)
+
 [1480. Running Sum of 1d Array](https://github.com/kumaeki/LeetCode/wiki/1480.-Running-Sum-of-1d-Array)
 
 </details>
