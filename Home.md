@@ -26,6 +26,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0120. Triangle](https://github.com/kumaeki/LeetCode/wiki/0120.-Triangle)
 
+[0128. Longest Consecutive Sequence](https://github.com/kumaeki/LeetCode/wiki/0128.-Longest-Consecutive-Sequence)
+
 [0150. Evaluate Reverse Polish Notation](https://github.com/kumaeki/LeetCode/wiki/0150.-Evaluate-Reverse-Polish-Notation)
 
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
