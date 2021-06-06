@@ -92,6 +92,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [1354. Construct Target Array With Multiple Sums](https://github.com/kumaeki/LeetCode/wiki/1354.-Construct-Target-Array-With-Multiple-Sums)
 
+[1383. Maximum Performance of a Team](https://github.com/kumaeki/LeetCode/wiki/1383.-Maximum-Performance-of-a-Team)
+
 [1423. Maximum Points You Can Obtain from Cards](https://github.com/kumaeki/LeetCode/wiki/1423.-Maximum-Points-You-Can-Obtain-from-Cards)
 
 [1465. Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts](https://github.com/kumaeki/LeetCode/wiki/1465.-Maximum-Area-of-a-Piece-of-Cake-After-Horizontal-and-Vertical-Cuts)
