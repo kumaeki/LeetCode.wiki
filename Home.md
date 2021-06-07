@@ -65,6 +65,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0745. Prefix and Suffix Search](https://github.com/kumaeki/LeetCode/wiki/0745.-Prefix-and-Suffix-Search)
 
+[0746. Min Cost Climbing Stairs](https://github.com/kumaeki/LeetCode/wiki/0746.-Min-Cost-Climbing-Stairs)
+
 [0816. Ambiguous Coordinates](https://github.com/kumaeki/LeetCode/wiki/0816.-Ambiguous-Coordinates)
 
 [0906. Super Palindromes](https://github.com/kumaeki/LeetCode/wiki/0906.-Super-Palindromes)
