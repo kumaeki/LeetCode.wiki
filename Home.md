@@ -69,7 +69,7 @@ Welcome to the my LeetCode memo!<br/>
 
 [0746. Min Cost Climbing Stairs](https://github.com/kumaeki/LeetCode/wiki/0746.-Min-Cost-Climbing-Stairs)
 
-[0729. My Calendar I]https://github.com/kumaeki/LeetCode/wiki/0729.-My-Calendar-I
+[0729. My Calendar I](https://github.com/kumaeki/LeetCode/wiki/0729.-My-Calendar-I)
 
 [0816. Ambiguous Coordinates](https://github.com/kumaeki/LeetCode/wiki/0816.-Ambiguous-Coordinates)
 
