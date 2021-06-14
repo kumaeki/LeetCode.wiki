@@ -127,4 +127,6 @@ Welcome to the my LeetCode memo!<br/>
 
 [1696. Jump Game VI](https://github.com/kumaeki/LeetCode/wiki/1696.-Jump-Game-VI)
 
+[1710. Maximum Units on a Truck](https://github.com/kumaeki/LeetCode/wiki/1710.-Maximum-Units-on-a-Truck)
+
 </details>
