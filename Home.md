@@ -79,6 +79,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0816. Ambiguous Coordinates](https://github.com/kumaeki/LeetCode/wiki/0816.-Ambiguous-Coordinates)
 
+[0871. Minimum Number of Refueling Stops ----- to be continued](https://github.com/kumaeki/LeetCode/wiki/0871.-Minimum-Number-of-Refueling-Stops)
+
 [0906. Super Palindromes](https://github.com/kumaeki/LeetCode/wiki/0906.-Super-Palindromes)
 
 [0943. Find the Shortest Superstring](https://github.com/kumaeki/LeetCode/wiki/0943.-Find-the-Shortest-Superstring)
