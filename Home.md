@@ -71,11 +71,13 @@ Welcome to the my LeetCode memo!<br/>
 
 [0709. To Lower Case](https://github.com/kumaeki/LeetCode/wiki/0709.-To-Lower-Case)
 
+[0729. My Calendar I](https://github.com/kumaeki/LeetCode/wiki/0729.-My-Calendar-I)
+
 [0745. Prefix and Suffix Search](https://github.com/kumaeki/LeetCode/wiki/0745.-Prefix-and-Suffix-Search)
 
 [0746. Min Cost Climbing Stairs](https://github.com/kumaeki/LeetCode/wiki/0746.-Min-Cost-Climbing-Stairs)
 
-[0729. My Calendar I](https://github.com/kumaeki/LeetCode/wiki/0729.-My-Calendar-I)
+[0795. Number of Subarrays with Bounded Maximum](https://github.com/kumaeki/LeetCode/wiki/0795.-Number-of-Subarrays-with-Bounded-Maximum)
 
 [0816. Ambiguous Coordinates](https://github.com/kumaeki/LeetCode/wiki/0816.-Ambiguous-Coordinates)
 
