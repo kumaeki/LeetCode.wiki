@@ -38,6 +38,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0304. Range Sum Query 2D Immutable](https://github.com/kumaeki/LeetCode/wiki/0304.-Range-Sum-Query-2D---Immutable)
 
+[0307. Range Sum Query Mutable](https://github.com/kumaeki/LeetCode/wiki/0307.-Range-Sum-Query---Mutable)
+
 [0318. Maximum Product of Word Lengths](https://github.com/kumaeki/LeetCode/wiki/0318.-Maximum-Product-of-Word-Lengths)
 
 [0326. Power of Three](https://github.com/kumaeki/LeetCode/wiki/0326.-Power-of-Three)
