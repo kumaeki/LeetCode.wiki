@@ -67,6 +67,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0609. Find Duplicate File in System](https://github.com/kumaeki/LeetCode/wiki/0609.-Find-Duplicate-File-in-System)
 
+[0629. K Inverse Pairs Array](https://github.com/kumaeki/LeetCode/wiki/0629.-K-Inverse-Pairs-Array)
+
 [0665. Non decreasing Array](https://github.com/kumaeki/LeetCode/wiki/0665.-Non-decreasing-Array)
 
 [0695. Max Area of Island. Non decreasing Array](https://github.com/kumaeki/LeetCode/wiki/0695.-Max-Area-of-Island)
