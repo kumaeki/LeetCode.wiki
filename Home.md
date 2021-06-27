@@ -42,6 +42,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0307. Range Sum Query Mutable](https://github.com/kumaeki/LeetCode/wiki/0307.-Range-Sum-Query---Mutable)
 
+[0315. Count of Smaller Numbers After Self](https://github.com/kumaeki/LeetCode/wiki/0315.-Count-of-Smaller-Numbers-After-Self)
+
 [0318. Maximum Product of Word Lengths](https://github.com/kumaeki/LeetCode/wiki/0318.-Maximum-Product-of-Word-Lengths)
 
 [0326. Power of Three](https://github.com/kumaeki/LeetCode/wiki/0326.-Power-of-Three)
