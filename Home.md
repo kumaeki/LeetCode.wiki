@@ -114,6 +114,8 @@ Welcome to the my LeetCode memo!<br/>
 
 <br>
 
+[1004. Max Consecutive Ones III](https://github.com/kumaeki/LeetCode/wiki/1004.-Max-Consecutive-Ones-III)
+
 [1048. Longest String Chain](https://github.com/kumaeki/LeetCode/wiki/1048.-Longest-String-Chain)
 
 [1192. Critical Connections in a Network](https://github.com/kumaeki/LeetCode/wiki/1192.-Critical-Connections-in-a-Network)
