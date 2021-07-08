@@ -85,6 +85,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0709. To Lower Case](https://github.com/kumaeki/LeetCode/wiki/0709.-To-Lower-Case)
 
+[0718. Maximum Length of Repeated Subarray](https://github.com/kumaeki/LeetCode/wiki/0718.-Maximum-Length-of-Repeated-Subarray)
+
 [0729. My Calendar I](https://github.com/kumaeki/LeetCode/wiki/0729.-My-Calendar-I)
 
 [0745. Prefix and Suffix Search](https://github.com/kumaeki/LeetCode/wiki/0745.-Prefix-and-Suffix-Search)
