@@ -40,6 +40,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
 
+[0295. Find Median from Data Stream](https://github.com/kumaeki/LeetCode/wiki/0295.-Find-Median-from-Data-Stream)
+
 [0300. Longest Increasing Subsequence](https://github.com/kumaeki/LeetCode/wiki/0300.-Longest-Increasing-Subsequence)
 
 [0304. Range Sum Query 2D Immutable](https://github.com/kumaeki/LeetCode/wiki/0304.-Range-Sum-Query-2D---Immutable)
