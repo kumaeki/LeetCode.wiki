@@ -40,6 +40,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
 
+[0205. Isomorphic Strings](https://github.com/kumaeki/LeetCode/wiki/0205.-Isomorphic-Strings)
+
 [0295. Find Median from Data Stream](https://github.com/kumaeki/LeetCode/wiki/0295.-Find-Median-from-Data-Stream)
 
 [0300. Longest Increasing Subsequence](https://github.com/kumaeki/LeetCode/wiki/0300.-Longest-Increasing-Subsequence)
