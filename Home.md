@@ -38,6 +38,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0150. Evaluate Reverse Polish Notation](https://github.com/kumaeki/LeetCode/wiki/0150.-Evaluate-Reverse-Polish-Notation)
 
+[0162. Find Peak Element](https://github.com/kumaeki/LeetCode/wiki/0162.-Find-Peak-Element)
+
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
 
 [0205. Isomorphic Strings](https://github.com/kumaeki/LeetCode/wiki/0205.-Isomorphic-Strings)
