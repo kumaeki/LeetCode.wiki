@@ -48,6 +48,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0205. Isomorphic Strings](https://github.com/kumaeki/LeetCode/wiki/0205.-Isomorphic-Strings)
 
+[0235. Lowest Common Ancestor of a Binary Search Tree](https://github.com/kumaeki/LeetCode/wiki/0235.-Lowest-Common-Ancestor-of-a-Binary-Search-Tree)
+
 [0295. Find Median from Data Stream](https://github.com/kumaeki/LeetCode/wiki/0295.-Find-Median-from-Data-Stream)
 
 [0300. Longest Increasing Subsequence](https://github.com/kumaeki/LeetCode/wiki/0300.-Longest-Increasing-Subsequence)
