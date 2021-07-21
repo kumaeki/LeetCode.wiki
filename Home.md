@@ -121,6 +121,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0816. Ambiguous Coordinates](https://github.com/kumaeki/LeetCode/wiki/0816.-Ambiguous-Coordinates)
 
+[0838. Push Dominoes](https://github.com/kumaeki/LeetCode/wiki/0838.-Push-Dominoes)
+
 [0871. Minimum Number of Refueling Stops](https://github.com/kumaeki/LeetCode/wiki/0871.-Minimum-Number-of-Refueling-Stops)
 
 [0906. Super Palindromes](https://github.com/kumaeki/LeetCode/wiki/0906.-Super-Palindromes)
