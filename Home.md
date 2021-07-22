@@ -127,6 +127,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0906. Super Palindromes](https://github.com/kumaeki/LeetCode/wiki/0906.-Super-Palindromes)
 
+[0915. Partition Array into Disjoint Intervals](https://github.com/kumaeki/LeetCode/wiki/0915.-Partition-Array-into-Disjoint-Intervals)
+
 [0927. Three Equal Parts](https://github.com/kumaeki/LeetCode/wiki/0927.-Three-Equal-Parts)
 
 [0943. Find the Shortest Superstring](https://github.com/kumaeki/LeetCode/wiki/0943.-Find-the-Shortest-Superstring)
