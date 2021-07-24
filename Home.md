@@ -119,6 +119,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0795. Number of Subarrays with Bounded Maximum](https://github.com/kumaeki/LeetCode/wiki/0795.-Number-of-Subarrays-with-Bounded-Maximum)
 
+[0814. Binary Tree Pruning](https://github.com/kumaeki/LeetCode/wiki/0814.-Binary-Tree-Pruning)
+
 [0816. Ambiguous Coordinates](https://github.com/kumaeki/LeetCode/wiki/0816.-Ambiguous-Coordinates)
 
 [0838. Push Dominoes](https://github.com/kumaeki/LeetCode/wiki/0838.-Push-Dominoes)
