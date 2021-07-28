@@ -137,6 +137,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0927. Three Equal Parts](https://github.com/kumaeki/LeetCode/wiki/0927.-Three-Equal-Parts)
 
+[0932. Beautiful Array](https://github.com/kumaeki/LeetCode/wiki/0932.-Beautiful-Array)
+
 [0943. Find the Shortest Superstring](https://github.com/kumaeki/LeetCode/wiki/0943.-Find-the-Shortest-Superstring)
 
 [0968. Binary Tree Cameras](https://github.com/kumaeki/LeetCode/wiki/0968.-Binary-Tree-Cameras)
