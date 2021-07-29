@@ -85,6 +85,8 @@ Welcome to the my LeetCode memo!<br/>
 
 <br>
 
+[0542. 01 Matrix](https://github.com/kumaeki/LeetCode/wiki/0542.-01-Matrix)
+
 [0554. Brick Wall](https://github.com/kumaeki/LeetCode/wiki/0554.-Brick-Wall)
 
 [0576. Out of Boundary Paths](https://github.com/kumaeki/LeetCode/wiki/0576.-Out-of-Boundary-Paths)
