@@ -4,6 +4,8 @@ Welcome to the my LeetCode memo!<br/>
 
 <br>
 
+[0001. Two Sum](https://github.com/kumaeki/LeetCode/wiki/0001.-Two-Sum)
+
 [0016. 3Sum Closest](https://github.com/kumaeki/LeetCode/wiki/0016.-3Sum-Closest)
 
 [0018. 4Sum](https://github.com/kumaeki/LeetCode/wiki/0018.-4Sum)
