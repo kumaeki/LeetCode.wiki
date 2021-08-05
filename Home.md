@@ -143,6 +143,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0871. Minimum Number of Refueling Stops](https://github.com/kumaeki/LeetCode/wiki/0871.-Minimum-Number-of-Refueling-Stops)
 
+[0877. Stone Game](https://github.com/kumaeki/LeetCode/wiki/0877.-Stone-Game)
+
 [0906. Super Palindromes](https://github.com/kumaeki/LeetCode/wiki/0906.-Super-Palindromes)
 
 [0915. Partition Array into Disjoint Intervals](https://github.com/kumaeki/LeetCode/wiki/0915.-Partition-Array-into-Disjoint-Intervals)
