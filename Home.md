@@ -80,6 +80,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0384. Shuffle an Array](https://github.com/kumaeki/LeetCode/wiki/0384.-Shuffle-an-Array)
 
+[0429. N ary Tree Level Order Traversal](https://github.com/kumaeki/LeetCode/wiki/0429.-N-ary-Tree-Level-Order-Traversal)
+
 [0462. Minimum Moves to Equal Array Elements II](https://github.com/kumaeki/LeetCode/wiki/0462.-Minimum-Moves-to-Equal-Array-Elements-II)
 
 [0473. Matchsticks to Square](https://github.com/kumaeki/LeetCode/wiki/0473.-Matchsticks-to-Square)
