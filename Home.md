@@ -151,6 +151,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0915. Partition Array into Disjoint Intervals](https://github.com/kumaeki/LeetCode/wiki/0915.-Partition-Array-into-Disjoint-Intervals)
 
+[0926. Flip String to Monotone Increasing](https://github.com/kumaeki/LeetCode/wiki/0926.-Flip-String-to-Monotone-Increasing)
+
 [0927. Three Equal Parts](https://github.com/kumaeki/LeetCode/wiki/0927.-Three-Equal-Parts)
 
 [0932. Beautiful Array](https://github.com/kumaeki/LeetCode/wiki/0932.-Beautiful-Array)
