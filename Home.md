@@ -159,6 +159,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0943. Find the Shortest Superstring](https://github.com/kumaeki/LeetCode/wiki/0943.-Find-the-Shortest-Superstring)
 
+[0954. Array of Doubled Pairs](https://github.com/kumaeki/LeetCode/wiki/0954.-Array-of-Doubled-Pairs)
+
 [0968. Binary Tree Cameras](https://github.com/kumaeki/LeetCode/wiki/0968.-Binary-Tree-Cameras)
 
 [0970. Powerful Integers](https://github.com/kumaeki/LeetCode/wiki/0970.-Powerful-Integers)
