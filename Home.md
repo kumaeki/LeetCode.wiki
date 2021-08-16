@@ -72,6 +72,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0300. Longest Increasing Subsequence](https://github.com/kumaeki/LeetCode/wiki/0300.-Longest-Increasing-Subsequence)
 
+[0303. Range Sum Query Immutable](https://github.com/kumaeki/LeetCode/wiki/0303.-Range-Sum-Query---Immutable)
+
 [0304. Range Sum Query 2D Immutable](https://github.com/kumaeki/LeetCode/wiki/0304.-Range-Sum-Query-2D---Immutable)
 
 [0307. Range Sum Query Mutable](https://github.com/kumaeki/LeetCode/wiki/0307.-Range-Sum-Query---Mutable)
