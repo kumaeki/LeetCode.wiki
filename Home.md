@@ -18,6 +18,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0034. Find First and Last Position of Element in Sorted Array](https://github.com/kumaeki/LeetCode/wiki/0034.-Find-First-and-Last-Position-of-Element-in-Sorted-Array)
 
+[0036. Valid Sudoku](https://github.com/kumaeki/LeetCode/wiki/0036.-Valid-Sudoku)
+
 [0042. Trapping Rain Water](https://github.com/kumaeki/LeetCode/wiki/0042.-Trapping-Rain-Water)
 
 [0045. Jump Game II](https://github.com/kumaeki/LeetCode/wiki/0045.-Jump-Game-II)
