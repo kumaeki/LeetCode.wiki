@@ -88,6 +88,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0326. Power of Three](https://github.com/kumaeki/LeetCode/wiki/0326.-Power-of-Three)
 
+[0331. Verify Preorder Serialization of a Binary Tree](https://github.com/kumaeki/LeetCode/wiki/0331.-Verify-Preorder-Serialization-of-a-Binary-Tree)
+
 [0336. Palindrome Pairs](https://github.com/kumaeki/LeetCode/wiki/0336.-Palindrome-Pairs)
 
 [0384. Shuffle an Array](https://github.com/kumaeki/LeetCode/wiki/0384.-Shuffle-an-Array)
