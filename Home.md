@@ -64,6 +64,8 @@ Welcome to the my LeetCode memo!<br/>
 
 [0150. Evaluate Reverse Polish Notation](https://github.com/kumaeki/LeetCode/wiki/0150.-Evaluate-Reverse-Polish-Notation)
 
+[0153. Find Minimum in Rotated Sorted Array](https://github.com/kumaeki/LeetCode/wiki/0153.-Find-Minimum-in-Rotated-Sorted-Array)
+
 [0162. Find Peak Element](https://github.com/kumaeki/LeetCode/wiki/0162.-Find-Peak-Element)
 
 [0204. Count Primes](https://github.com/kumaeki/LeetCode/wiki/0204.-Count-Primes)
